@@ -311,7 +311,7 @@ const App = () => {
                </div>
                <div className="space-y-4 text-xs leading-relaxed text-sky-100/70 italic">
                   <p>
-                    <strong className="text-white">Alexa King (AKA \"Mercy Danger\")</strong> is a software engineer and peer support specialist. She began working on the intersection of technology and mental wellness as a web development student at the <strong className="text-sky-400">Grace Hopper Program</strong> in 2019.
+                    <strong className="text-white">Alexa King (AKA "Mercy Danger")</strong> is a software engineer and peer support specialist. She began working on the intersection of technology and mental wellness as a web development student at the <strong className="text-sky-400">Grace Hopper Program</strong> in 2019.
                   </p>
                   <p>
                     Mariposa is an open-source tool built by and for <strong className="text-white">"fellow travelers."</strong> It is designed to augment traditional services by providing 24/7/365 DBT coaching.
